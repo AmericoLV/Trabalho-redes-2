@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs written by the servers
+*.log
+
+# IDE files
+.vscode/
+.idea/
